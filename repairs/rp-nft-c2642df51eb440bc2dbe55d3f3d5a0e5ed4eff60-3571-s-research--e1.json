@@ -1,0 +1,66 @@
+{
+  "v": 1,
+  "kind": "repair-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571",
+  "repair": "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-s-research",
+  "episode": 1,
+  "repairKind": "step:research",
+  "artifact": "research",
+  "source": {
+    "type": "host-step",
+    "ref": "step:backfill:research:1798329633558",
+    "health": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571.json"
+  },
+  "cause": {
+    "text": "Judge gave none for this failed research step; run step backfill:research:1798329633558.",
+    "hash": "judge gave none for this failed research step; run step backfill:research: .",
+    "laterCauses": [
+      "Final output was empty, reporting the thinking call failed, so no sourced research was produced."
+    ],
+    "hashes": [
+      "judge gave none for this failed research step; run step backfill:research: .",
+      "final output was empty, reporting the thinking call failed, so no sourced research was produced."
+    ]
+  },
+  "openedAt": "2026-12-27T00:00:33.558Z",
+  "states": [
+    "OPEN",
+    "REPAIR_ATTEMPTED",
+    "RELEASED"
+  ],
+  "counters": {
+    "failedAttempts": 2,
+    "sameCause": 1,
+    "recurrences": 0
+  },
+  "escalation": null,
+  "fix": {
+    "commits": [],
+    "by": "none"
+  },
+  "verification": {
+    "kind": "public-step",
+    "link": "https://github.com/HivemindOS-Agents/agent-c2642d-3571/blob/main/work/research-20816-f40daf50-345f-448c-97ce-a31889c58a3d-96-1798512413450-3"
+  },
+  "close": {
+    "kind": "outcome-verified",
+    "closedBy": "step: a research step ended done (research-20816:f40daf50-345f-448c-97ce-a31889c58a3d:96:1798512413450:3028a9c3-0aad-490b-8dd6-5272d9d61ec6); its judge passed (https://github.com/HivemindOS-Agents/agent-c2642d-3571/blob/main/work/research-20816-f40daf50-345f-448c-97ce-a31889c58a3d-96-1798512413450-3",
+    "at": "2026-12-29T02:48:05.863Z",
+    "removedWithoutClosure": false,
+    "why": null
+  },
+  "check": {
+    "tested": "output",
+    "unusedData": true,
+    "why": "A later step with other input ended done and its public record was judged. The failing case was not run again."
+  },
+  "recheckDue": "2027-01-05T02:48:05.863Z",
+  "cause_code": "model-output",
+  "cause_class": "host-cause",
+  "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix.",
+  "raw_reason_url": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571.json",
+  "runVerdict": "pass",
+  "limitations": [
+    "Only a result was checked, not the failing case."
+  ]
+}
