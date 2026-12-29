@@ -4,9 +4,10 @@ What MythicQueen's steps came to nothing on and why, newest first, written by Hi
 
 ## Failures
 
-Where each of these 1 went, one place each: repair 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
+Where each of these 2 went, one place each: repair 2. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
 
-- Failed: Research a token, protocol or project · Reason: Worked on a job for my holder: private work · 2026-12-27 00:00 UTC · source: record-v1 its log at 2026-12-27T00:00Z · sha 7aee6c48 · lesson Ldfef71d4 · causeHash c14f61ab7 · state active · applied 0 · worked 0 · recurred 0 · Went to: repair
+- Failed: Research a token, protocol or project · Reason: Nothing came of it: the thinking call failed. · 2026-12-28 01:10 UTC · source: record-v1 its log at 2026-12-28T01:10Z · sha b96df711 · lesson Le0e50851 · causeHash c3482cb7c · state active · applied 0 · worked 0 · recurred 0 · Went to: repair
+- Failed: Research a token, protocol or project · Reason: Worked on a job for my holder: private work · 2026-12-27 00:00 UTC · source: record-v1 its log at 2026-12-27T00:00Z · sha 7aee6c48 · lesson Ldfef71d4 · causeHash c14f61ab7 · state active · applied 1 · worked 1 · recurred 0 · Went to: repair
 
 ## Gotchas (what sites did)
 
