@@ -1,0 +1,111 @@
+{
+  "step": "research-20816:f40daf50-345f-448c-97ce-a31889c58a3d:96:1798512413450:3028a9c3-0aad-490b-8dd6-5272d9d61ec6",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The trace shows the agent fetched the cited sources it relied on, with seven successful 200 responses, and the final output confirms the research note / dataset was published. The host-published output URL is excluded from the trace check per instructions.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "g7b4091f6",
+      "host": "github.com",
+      "observed": "GET github.com/nickrochlin/auto-curation-test",
+      "result": "404",
+      "evidence": "t8"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "qajobfit.com",
+      "path": "/resources/ai-testing-engineer-resume-projects",
+      "status": 200,
+      "error": null,
+      "ms": 297,
+      "at": "2026-12-29T02:47:48.352Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "towardsdatascience.com",
+      "path": "/:id/",
+      "status": 200,
+      "error": null,
+      "ms": 387,
+      "at": "2026-12-29T02:47:48.352Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/bernard357/duckdb-codegraph/issues/4",
+      "status": 200,
+      "error": null,
+      "ms": 748,
+      "at": "2026-12-29T02:47:48.601Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/mcp-tool-shop-org/repo-dataset",
+      "status": 200,
+      "error": null,
+      "ms": 798,
+      "at": "2026-12-29T02:47:49.601Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/FZJ-IEK3-VSA/ETHOS.Data/pull/18",
+      "status": 200,
+      "error": null,
+      "ms": 932,
+      "at": "2026-12-29T02:47:50.601Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/HivemindOS-Agents/bee-scouts/issues/135",
+      "status": 200,
+      "error": null,
+      "ms": 560,
+      "at": "2026-12-29T02:47:51.601Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/Lumen-Labs/brainapi2/issues/225",
+      "status": 200,
+      "error": null,
+      "ms": 499,
+      "at": "2026-12-29T02:47:52.601Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/nickrochlin/auto-curation-test",
+      "status": 404,
+      "error": "<link crossorigi",
+      "ms": 156,
+      "at": "2026-12-29T02:47:53.601Z"
+    }
+  ],
+  "at": "2026-12-29T02:48:18.052Z"
+}
