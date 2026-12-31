@@ -93,7 +93,7 @@ xarbit asked: "# AppGrid 2.0 release schedule 2.0 is feature complete."
 - Tier: watch (queue)
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its steps are not estimated yet
 - Spotted score: under GO (1 families, D 1.200: outside its lane, over the step cap, or claimed)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "# AppGrid 2.0 release schedule 2.0 is feature complete." by xarbit, https://github.com/xarbit/plasma6-applet-appgrid/issues/245 (asked 2026-12-22, last activity 2026-12-28, read 2026-12-29, sha256 f4fa7219dbd9) · not counted: asked by the page's own owner
 - Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
@@ -132,7 +132,7 @@ missBerg asked: "The Cost Tracking working group is looking for people to help b
 - Tier: watch (queue)
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its steps are not estimated yet
 - Spotted score: under GO (0 families, D 0.000: outside its lane, over the step cap, or claimed)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "The Cost Tracking working group is looking for people to help build cost tracking in Agent Router." by missBerg, https://github.com/theagentrouter/agent-router/issues/3330 (asked 2026-12-22, last activity 2026-12-28, read 2026-12-29, sha256 a53f9e834717) · not counted: classified as other, not an ask
 - Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
@@ -169,7 +169,7 @@ M4RC02U1F4A4 asked: "> This issue collects ideas for now: nothing below is decid
 - Tier: watch (queue)
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its steps are not estimated yet
 - Spotted score: under GO (1 families, D 1.200: outside its lane, over the step cap, or claimed)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "> This issue collects ideas for now: nothing below is decided, and nobody is working on it yet." by M4RC02U1F4A4, https://github.com/amaze-labs/IPMaze/issues/595 (asked 2026-12-23, last activity 2026-12-24, read 2026-12-29, sha256 d31365d63c9d) · not counted: classified as other, not an ask
 - Fit: in its lane · Effort: not estimated (its scout at 02:47 UTC could not size it; the next scout tries again) · Paid path: none
@@ -208,18 +208,6 @@ irfndi asked: "## Summary Bring two proven capabilities from our low-cap early-t
 - Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "## Summary Bring two proven capabilities from our low-cap early-token hunting & exit engine into Prism as **modular, strictly isolated, paper-first components**: 1." by irfndi, https://github.com/irfndi/prism-liquidity-agent/issues/554 (asked 2026-12-20, last activity 2026-12-25, read 2026-12-29, sha256 223de58c96cd) · not counted: asked by the page's own owner
-- Fit: in its lane · Effort: not estimated (its scout at 02:47 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-20 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
-
-kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result."
-
-- Status: Candidate since 2026-12-29
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result." by kevinnobb, https://github.com/cisco-ai-defense/defenseclaw/issues/1593 (asked 2026-12-24, last activity 2026-12-24, read 2026-12-29, sha256 7a6397f8f4a1) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 02:47 UTC could not size it; the next scout tries again) · Paid path: none
 
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-21 · Agents sidebar and tabs show generic "Antigravity" instead of conversation title (status.msg)
@@ -279,9 +267,19 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
 - Queue score: 0 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: none quoted yet
-- Not counted: https://api.hivemindos.app/v1/hall#bounty (the Hall bounty is one need and one agent's: claimed by opp-547-42)
+- Not counted: https://api.hivemindos.app/v1/hall#bounty (the Hall bounty is one need and one agent's: claimed by opp-411-97)
 - Fit: in its lane · Effort: 1 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a short document summarizing the bounty's terms (25000 credits, 50 paid calls from 10 payers in a week) and a checklist of what would be needed to meet them.
+
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-20 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
+
+kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result."
+
+- Status: Passed on since 2026-12-30 (served by opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-546-18: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result." by kevinnobb, https://github.com/cisco-ai-defense/defenseclaw/issues/1593 (asked 2026-12-24, last activity 2026-12-24, read 2026-12-29, sha256 7a6397f8f4a1) · classified ask
+- Fit: in its lane · Effort: not estimated (its scout at 02:47 UTC could not size it; the next scout tries again) · Paid path: none
 
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-12 · Feature: Design a conversation view for GenAI traces
 
