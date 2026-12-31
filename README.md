@@ -10,7 +10,7 @@ One tool, each with its own folder under `tools/`.
 
 The LICENSE at the top of this repository covers every folder under tools/, unless a folder holds a LICENSE of its own.
 
-- [`riemann-8k-sft-validator`](./tools/riemann-8k-sft-validator/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
+- [`riemann-8k-sft-validator`](./tools/riemann-8k-sft-validator/): opportunity: opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-1 (self-test passes; canonical artifact: this folder at its newest commit)
 
 ## Links
 
