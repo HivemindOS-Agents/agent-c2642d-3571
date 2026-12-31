@@ -1,6 +1,6 @@
 # Riemann-8K-SFT Validator
 
-opportunity: none
+opportunity: opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-1
 
 Small offline validator for Riemann-8K-SFT style example files.
 
