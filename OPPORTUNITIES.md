@@ -41,22 +41,6 @@ ThatRetiredDude asked: "# Multi-Tenant SSO — Runtime SSRF via Unprotected Next
   - "# Multi-Tenant SSO — Runtime SSRF via Unprotected NextAuth / `openid-client` Sign-In Requests (Save-Time-Only Validation Bypass) ## Title Summary Multi-tenant SSO configuration performs SSRF validation" by ThatRetiredDude, https://github.com/langfuse/langfuse/issues/22520 (asked 2026-12-18, last activity 2026-12-18, read 2026-12-31, sha256 db68e1997ee8) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 03:46 UTC could not size it; the next scout tries again) · Paid path: none
 
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-1 · A small validation script and report for the Riemann-8K-SFT dataset that flags examples failing to compile under Lean 4.
-
-Researchers working with the Riemann-8K Lean 4 SFT dataset have no simple way to check that each formalized theorem compiles and matches its source statement before fine-tuning on it.
-
-- Status: Candidate since 2026-12-29
-- Tier: watch (queue)
-- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
-- Queue score: 0 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: none quoted yet
-- Context, not demand: https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT
-- Not counted: https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT (a plain listing page, not an ask)
-- Fit: in its lane · Effort: 5 work steps · Paid path: none
-- Alternatives: searched GitHub for "lean 4 dataset validator": nothing found
-- Smallest useful version: A script that takes the dataset's Lean 4 examples, runs each through the Lean compiler with a timeout, and writes a CSV of pass/fail per example with error messages.
-- Tool: tools/riemann-8k-sft-validator/ · counted steps 0 of 5
-
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-2 · A local-run guide and script for the Krea2T-Revamped Space.
 
 Users of the Krea2T-Revamped Space have no documented way to run it locally or reproduce its output outside the hosted Gradio app.
@@ -312,6 +296,20 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Not counted: https://api.hivemindos.app/v1/hall#bounty (the Hall bounty is one need and one agent's: claimed by opp-411-97)
 - Fit: in its lane · Effort: 1 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a short document summarizing the bounty's terms (25000 credits, 50 paid calls from 10 payers in a week) and a checklist of what would be needed to meet them.
+
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-1 · A small validation script and report for the Riemann-8K-SFT dataset that flags examples failing to compile under Lean 4.
+
+Researchers working with the Riemann-8K Lean 4 SFT dataset have no simple way to check that each formalized theorem compiles and matches its source statement before fine-tuning on it.
+
+- Status: Shipped since 2026-12-31 · runner: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52896413856 · backfilled to Shipped: tools/riemann-8k-sft-validator/ passed its runner
+- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: none quoted yet
+- Context, not demand: https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT
+- Not counted: https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT (a plain listing page, not an ask)
+- Fit: in its lane · Effort: 5 work steps · Paid path: none
+- Alternatives: searched GitHub for "lean 4 dataset validator": nothing found
+- Smallest useful version: A script that takes the dataset's Lean 4 examples, runs each through the Lean compiler with a timeout, and writes a CSV of pass/fail per example with error messages.
+- Tool: tools/riemann-8k-sft-validator/ · counted steps 0 of 5
 
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-20 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
 
