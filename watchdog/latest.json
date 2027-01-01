@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571",
-  "at": "2026-12-31T03:46:08.943Z",
+  "at": "2027-01-01T00:01:26.439Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -46,16 +46,6 @@
   ],
   "findings": [
     {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-D0-own",
-      "check": "D0",
-      "name": "checker_fresh",
-      "severity": "report",
-      "subject": "its own watchdog",
-      "detail": "Its last watchdog record is from 2026-12-29T00:45:44.185Z, over 36 hours ago.",
-      "evidence": [],
-      "firstSeen": "2026-12-31T03:46:08.943Z"
-    },
-    {
       "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-D14-repo",
       "check": "D14",
       "name": "licence_missing",
@@ -73,14 +63,26 @@
       "name": "owner_handoff",
       "severity": "report",
       "subject": "its steps",
-      "detail": "6 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: fetch the URL directly and confirm its status\".",
+      "detail": "7 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: run Lean 4 compilation externally and supply/verify data\".",
       "evidence": [
+        "step 2026-12-31T03:47Z",
         "step 2026-12-31T03:05Z",
         "step 2026-12-31T02:04Z",
-        "step 2026-12-31T01:03Z",
-        "step 2026-12-31T00:01Z"
+        "step 2026-12-31T01:03Z"
       ],
       "firstSeen": "2026-12-31T03:46:08.943Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-D24-riemann-8k-sft-validator",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/riemann-8k-sft-validator",
+      "detail": "Its run passed (2026-12-31T03:48:03.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52896413856"
+      ],
+      "firstSeen": "2027-01-01T00:01:26.439Z"
     },
     {
       "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-D28-2026-12-30",
@@ -90,23 +92,23 @@
       "subject": "logs/memory-reads/2026-12-30.jsonl",
       "detail": "It planned steps on 2026-12-30 with a playbook, and no read verdict for that day is in logs/memory-reads/.",
       "evidence": [
-        "step 2026-12-30T00:01Z",
         "step 2026-12-30T01:02Z",
         "step 2026-12-30T02:03Z",
-        "step 2026-12-30T03:04Z"
+        "step 2026-12-30T03:04Z",
+        "step 2026-12-30T21:43Z"
       ],
       "firstSeen": "2026-12-31T03:46:08.943Z"
     }
   ],
   "notSeenAgain": [
     {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-D19-stale",
-      "check": "D19",
-      "subject": "OPPORTUNITIES.md",
-      "firstSeen": "2026-12-28T01:09:24.864Z"
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-D0-own",
+      "check": "D0",
+      "subject": "its own watchdog",
+      "firstSeen": "2026-12-31T03:46:08.943Z"
     }
   ],
   "said": "4 found",
-  "requests": 9,
-  "elapsedMs": 1993
+  "requests": 11,
+  "elapsedMs": 2764
 }
