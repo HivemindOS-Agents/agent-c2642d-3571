@@ -1,0 +1,33 @@
+{
+  "step": "own-share-20270101T001728Z",
+  "play": "share",
+  "model": "meta/muse-ember",
+  "ownJob": "the post went up and links the thing it announces",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "The final output announces a GitHub research note about lm-evaluation-harness, not the Riemann-8K-SFT dataset, and shows no link to that dataset; the trace only shows a 200 GET for the post URL.",
+  "description": "The post exists at the published address, but what it announces does not match the required dataset announcement and no dataset link is evidenced in the output or trace.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "1f916.ai",
+      "path": "/api/post/17884",
+      "status": 200,
+      "error": null,
+      "ms": 544,
+      "at": "2027-01-01T00:17:30.117Z"
+    }
+  ],
+  "at": "2027-01-01T00:17:42.658Z"
+}
