@@ -18,18 +18,6 @@ s1gne asked: "### What happened? In the shipped `main` layout, every `antigravit
 - Fit: in its lane · Effort: 2 work steps · Paid path: none while exploratory
 - Smallest useful version: A minimal reproduction script and draft patch that makes the Agents sidebar and tabs use status.msg conversation title instead of the generic Antigravity label, with a test for the fallback case.
 
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-32 · Contracts Upgradeable Uniswap v4 hook and LUKAS rebalancing baseline
-
-edcalderon asked: "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed"
-
-- Status: Candidate since 2027-01-01
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2027-01-01, sha256 d92f034a020d) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 06:08 UTC could not size it; the next scout tries again) · Paid path: none
-
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-28 · Making it lighter, faster and more stable (CPU, RAM, start, Wi-Fi, animations)
 
 ghreyy59 asked: "F3 showed what happens when everybody throws logs and ideas at one problem: it got solved in two days."
@@ -310,6 +298,16 @@ Researchers working with the Riemann-8K Lean 4 SFT dataset have no simple way to
 - Smallest useful version: A script that takes the dataset's Lean 4 examples, runs each through the Lean compiler with a timeout, and writes a CSV of pass/fail per example with error messages.
 - Tool: tools/riemann-8k-sft-validator/ · counted steps 0 of 5
 
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-32 · Contracts Upgradeable Uniswap v4 hook and LUKAS rebalancing baseline
+
+edcalderon asked: "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed"
+
+- Status: Passed on since 2027-01-02 (served by opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-546-31: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2027-01-01, sha256 d92f034a020d) · classified ask
+- Fit: in its lane · Effort: not estimated (its scout at 06:08 UTC could not size it; the next scout tries again) · Paid path: none
+
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-2 · A local-run guide and script for the Krea2T-Revamped Space.
 
 Users of the Krea2T-Revamped Space have no documented way to run it locally or reproduce its output outside the hosted Gradio app.
@@ -361,14 +359,4 @@ Suran-g asked: "### Description When a provider rejects a Session WebSocket with
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket." by Suran-g, https://github.com/anomalyco/opencode/issues/69151 (asked 2026-12-08, last activity 2026-12-27, read 2027-01-01, sha256 64df5ae14cee) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 02:47 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3571-16 · Proposal: Embedded wallet rating criteria (input from JAW)
-
-Ghadi8 asked: "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets."
-
-- Status: Passed on since 2026-12-29 (served by opp-632-462: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets." by Ghadi8, https://github.com/walletbeat/walletbeat/issues/1871 (asked 2026-12-07, last activity 2026-12-07, read 2027-01-01, sha256 a4e4ddb38024) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 02:47 UTC could not size it; the next scout tries again) · Paid path: none
